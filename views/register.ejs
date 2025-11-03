@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PawParty-register</title>
+    <%- include('modules/globalLinks') %>
+  </head>
+  <body class="registerSection">
+    <header><%- include('modules/navbar') %></header>
+    <main>
+      <div class="d-flex flex-column mt-2 container m-auto pb-5 gap-2">
+        <div class="row">
+          <div class="col-md-6 col-10">
+            <h2 class="text-white ml-1">
+              Register to
+              <span class="d-inline-flex align-items-center ms-1 text-nowrap">
+                <span class="text-danger">paw</span>
+                <span class="text-warning">party</span>
+              </span>
+            </h2>
+            <p class="text-white ml-1">and become part of this great family!</p>
+            <div class="card shadow-sm">
+              <div class="card-body">
+                <h3 class="card-title text-center mb-4 mt-4">Sign up Form</h3>
+                <form action="/owners/register" method="post" enctype="multipart/form-data">
+                  <div class="form-floating mb-3">
+                    <input type="text" class="form-control" id="InputName" name="owner_name" placeholder="name" />
+                    <label for="InputName">Name</label>
+                  </div>
+                  <div class="form-floating mb-3">
+                    <input type="text" class="form-control" id="InputLast_Name" name="owner_lastname" placeholder="last name" />
+                    <label for="InputLastName">Last name</label>
+                  </div>
+                  <div class="form-floating mb-3">
+                    <input type="email" class="form-control" id="InputEmail" name="email" placeholder="name@example.com" />
+                    <label for="InputEmail">Email</label>
+                  </div>
+
+                  <div class="form-floating mb-3">
+                    <input type="password" class="form-control" id="InputPassword" name="password" placeholder="password" />
+                    <label for="InputPassword">Password</label>
+                  </div>
+
+                  <div class="form-floating mb-3">
+                    <textarea id="owner_description" class="form-control" name="owner_description" rows="3 " cols="80" style="height: auto"></textarea>
+                    <label for="owner_description">Description</label>
+                  </div>
+
+                  <div class="form-floating mb-4">
+                    <input type="text" class="form-control" id="InputNumber" name="owner_phone" placeholder="phone number" />
+                    <label for="InputNumber">Phone Number</label>
+                  </div>
+
+                  <div class="form-floating mb-4">
+                    <input type="file" class="form-control" id="InputImagen" name="owner_img" />
+                    <label for="InputImagen" class="form-label">Add an image</label>
+                  </div>
+
+                  <p class="error"><%= typeof message != 'undefined' ? message : null %></p>
+                  <button type="submit" class="btn btn-danger w-100">Submit</button>
+                  <p>
+                    Already registered?
+                    <a href="/owners/login">Login here</a>
+                  </p>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <%- include('modules/footer') %>
+  </body>
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO"
+    crossorigin="anonymous"
+  ></script>
+</html>

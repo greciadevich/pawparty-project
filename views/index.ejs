@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Paw-Party</title>
+    <%- include('modules/globalLinks') %>
+  </head>
+  <body class="homepage">
+    <header><%- include('modules/navbar') %></header>
+    <main>
+      <div class="index-section1 text-center d-flex justify-content-center flex-column">
+        <h1 class="text-white">
+          Welcome to
+          <span class="d-inline-flex gap-0 py-1 px-2 bg-white rounded ms-2 text-nowrap">
+            <span class="text-danger">paw</span>
+            <span class="text-warning">party</span>
+          </span>
+        </h1>
+        <h2 class="text-white">the fastest-growing social network just for pet lovers!</h2>
+        <p class="text-white">More than 30,000 happy members already sharing paw-sonal stories, photos and tips.</p>
+      </div>
+
+      <section class="py-5">
+        <div class="container">
+          <div class="row g-4 align-items-center">
+            <div class="col-md-6">
+              <div class="p-4 bg-light rounded-3">
+                <h2 class="mb-3">Make a better world for pets</h2>
+                <p class="mb-4">Help lead the change for good.</p>
+                <a href="#" class="btn btn-danger rounded-pill px-4">Learn more</a>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <img src="/images/index2.png" alt="Woman kissing puppy" class="img-fluid rounded-3" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="carrusel-section">
+            <div id="testimonialCarousel" class="carousel slide py-5 container" data-bs-ride="carousel">
+          <div class="carousel-inner text-center">
+            <div class="carousel-item active">
+              <img class="carrusel mx-auto" src="/images/owners/6.jpg" />
+              <blockquote class="blockquote">
+                <p class="mb-4">Taquito’s birthday was an absolute tail-wagging sensation thanks to Paw Party’s custom bone-shaped cake and festive puppy playpen, where every furry guest could romp to their heart’s content. From fetching party favors to striking poses in a goofy doggy photo booth, every moment was orchestrated to perfection!</p>
+                <footer class="blockquote-footer">Kathy S.</footer>
+              </blockquote>
+            </div>
+            <div class="carousel-item">
+              <img class="carrusel mx-auto" src="/images/owners/1.jpg" />
+              <blockquote class="blockquote">
+                <p class="mb-4">Gaston strutted into the Paw Party café with her whiskers twitching in excitement, and within moments she’d discovered her new tribe of feline friends. The sunlit lounge, complete with cozy window perches and plush cat hammocks, set the perfect scene for playful chases and synchronized purring. </p>
+                <footer class="blockquote-footer">Nicky B.</footer>
+              </blockquote>
+            </div>
+            <div class="carousel-item">
+              <img class="carrusel mx-auto" src="/images/owners/5.jpg" />
+              <blockquote class="blockquote">
+                <p class="mb-4">Every playdate takes place in a safe, secure environment with clean, well-maintained play areas, so I can relax knowing my pup is in good hands. The thoughtfully curated guest list means playmates are always compatible in size and temperament, preventing the usual worries about roughhousing or overwhelmed pups! </p>
+                <footer class="blockquote-footer">Miranda H.</footer>
+              </blockquote>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+            <!-- <span class="carousel-control-prev-icon"></span> -->
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+<!--             <span class="carousel-control-next-icon"></span>
+ -->          </button>
+        </div>
+      </section>
+    </main>
+    <%- include('modules/footer') %>
+  </body>
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO"
+    crossorigin="anonymous"
+  ></script>
+</html>

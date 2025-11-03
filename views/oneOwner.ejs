@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Paw Party - profile</title>
+    <%- include('modules/globalLinks') %>
+  </head>
+  <body class="oneowner-section">
+    <header><%- include('modules/navbar') %></header>
+    <main>
+      <div class="col d-flex flex-column justify-content-center mt-5 container m-auto">
+        <div class="row m-auto w-100">
+          <img src="/images/owners/<%= result.owner_img?result.owner_img:'default.png' %>" alt="owner image" class="col-md-4 col-sm-12" />
+          <div class="col-md-8 col-sm-12">
+            <h1><%= result.owner_name %> <%= result.owner_lastname %>'s Profile</h1>
+            <p>
+              email: <%= result.email %>
+              <br />
+              phone number: <%= result.owner_phone %>
+            </p>
+            <p><%= result.owner_description %></p>
+          </div>
+        </div>
+        <section class="m-auto mt-5">
+          <h2><%= result.owner_name %> <%= result.owner_lastname %>'s Pets</h2>
+          <div class="row g-3">
+            <% pets.forEach((elem)=>{ %>
+            <div class="col-lg-4 col-md-6 col-sm-12">
+              <div class="card h-100 p-0">
+                <img src="/images/pets/<%= elem.pet_img?elem.pet_img:'petDefault.png' %>" class="card-img-top" alt="Pet image" />
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title"><%= elem.pet_name %></h5>
+                  <p class="card-text"><%= elem.pet_description %></p>
+                  <p class="card-text">Type: <%= elem.pet_type %></p>
+                  <p class="card-text">Adoption year: <%= elem.pet_adoption_year %></p>
+                  <div class="mt-auto">
+                    <a href="/pets/deletepet/<%= elem.pet_id %>" class="btn btn-danger">Delete Pet</a>
+                    <a href="/pets/editpet/<%= elem.pet_id %>" class="btn btn-danger">Edit Pet</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <% }) %>
+          </div>
+        </section>
+      </div>
+    </main>
+    <%- include('modules/footer') %>
+  </body>
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO"
+    crossorigin="anonymous"
+  ></script>
+</html>
